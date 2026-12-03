@@ -49,11 +49,11 @@
     "watch": "tsc -w"
   },
   "dependencies": {
-    "@eclipse-glsp/protocol": "2.9.0-next.3",
+    "@eclipse-glsp/protocol": "2.9.0-next.25",
     "vscode-jsonrpc": "8.2.0",
     "vscode-messenger": "^0.4.5",
     "vscode-messenger-common": "^0.4.5",
-    "ws": "^8.13.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/vscode": "^1.101.0",
