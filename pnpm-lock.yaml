@@ -330,7 +330,7 @@ importers:
         specifier: ^0.2.2
         version: 0.2.2
       vscode-jsonrpc:
-        specifier: 8.2.0
+        specifier: '>=8.2.0 <11.0.0'
         version: 8.2.0
       vscode-messenger:
         specifier: ^0.4.5
@@ -361,7 +361,7 @@ importers:
         specifier: ^0.2.2
         version: 0.2.2
       vscode-jsonrpc:
-        specifier: 8.2.0
+        specifier: '>=8.2.0 <11.0.0'
         version: 8.2.0
       vscode-messenger-common:
         specifier: ^0.4.5
