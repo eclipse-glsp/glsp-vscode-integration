@@ -50,7 +50,7 @@
   },
   "dependencies": {
     "@eclipse-glsp/protocol": "2.9.0-next.25",
-    "vscode-jsonrpc": "8.2.0",
+    "vscode-jsonrpc": ">=8.2.0 <11.0.0",
     "vscode-messenger": "^0.4.5",
     "vscode-messenger-common": "^0.4.5",
     "ws": "^8.23.0"
