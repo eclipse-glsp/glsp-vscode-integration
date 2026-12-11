@@ -2,6 +2,12 @@
 
 <!-- changelog-generated-up-to: 211f9fb58cbda3d822d498d59e3b9265557ca223 -->
 
+## v2.10.0 - active
+
+### Changes
+
+### Potentially Breaking Changes
+
 ## [v2.9.0 - 11/12/2026](https://github.com/eclipse-glsp/glsp-vscode-integration/releases/tag/v2.9.0)
 
 ### Changes
