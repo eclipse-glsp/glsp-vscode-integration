@@ -1,7 +1,7 @@
 {
   "name": "@eclipse-glsp/vscode-integration",
   "displayName": "GLSP VSCode Integration",
-  "version": "2.9.0-next",
+  "version": "2.9.0",
   "description": "Glue code to integrate GLSP diagrams in VSCode extensions (extension part)",
   "keywords": [
     "eclipse",
@@ -49,7 +49,7 @@
     "watch": "tsc -w"
   },
   "dependencies": {
-    "@eclipse-glsp/protocol": "2.9.0-next.25",
+    "@eclipse-glsp/protocol": "2.9.0",
     "vscode-jsonrpc": "8.2.0",
     "vscode-messenger": "^0.4.5",
     "vscode-messenger-common": "^0.4.5",
