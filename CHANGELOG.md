@@ -1,10 +1,18 @@
 # Eclipse GLSP VSCode Integration Changelog
 
+<!-- changelog-generated-up-to: 211f9fb58cbda3d822d498d59e3b9265557ca223 -->
+
 ## v2.9.0 - active
 
 ### Changes
 
+- [playwright] Add `@eclipse-glsp/playwright-vscode`, the VS Code integration of the GLSP Playwright framework, and move the VS Code e2e tests into this repository [#113](https://github.com/eclipse-glsp/glsp-vscode-integration/pull/113)
+- [deps] Raise `ws` to ^8.23.0 in `@eclipse-glsp/vscode-integration` to clear audit advisories [#119](https://github.com/eclipse-glsp/glsp-vscode-integration/pull/119)
+
 ### Potentially Breaking Changes
+
+- [build] Raise the minimum Node version to 24 and consume the client, protocol and Node server packages from `glsp-core` [#113](https://github.com/eclipse-glsp/glsp-vscode-integration/pull/113)
+    - Move to Node.js 24 (and pnpm 12 for development)
 
 ## [v2.8.0 - 31/08/2026](https://github.com/eclipse-glsp/glsp-vscode-integration/releases/tag/v2.8.0)
 
