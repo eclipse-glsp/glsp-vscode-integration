@@ -1,6 +1,6 @@
 {
   "name": "@eclipse-glsp/playwright-vscode",
-  "version": "2.9.0-next",
+  "version": "2.9.0",
   "description": "VS Code integration for the GLSP Playwright testing framework",
   "keywords": [
     "diagram",
@@ -58,7 +58,7 @@
     "watch": "tsc -w"
   },
   "dependencies": {
-    "@eclipse-glsp/playwright": "2.9.0-next.25",
+    "@eclipse-glsp/playwright": "2.9.0",
     "@vscode/test-electron": "^2.3.2",
     "uuid": "^14.0.0"
   },

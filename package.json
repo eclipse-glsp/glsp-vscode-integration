@@ -1,5 +1,5 @@
 {
-  "version": "2.9.0-next",
+  "version": "2.9.0",
   "private": true,
   "scripts": {
     "build": "pnpm compile && pnpm bundle",
@@ -30,7 +30,7 @@
     "workflow:webview": "pnpm -C example/workflow/webview"
   },
   "devDependencies": {
-    "@eclipse-glsp/dev": "2.9.0-next.25",
+    "@eclipse-glsp/dev": "2.9.0",
     "@types/node": "24.x",
     "@types/vscode": "^1.101.0",
     "concurrently": "^9.2.5",

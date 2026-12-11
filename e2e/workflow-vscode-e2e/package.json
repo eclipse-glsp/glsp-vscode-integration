@@ -1,6 +1,6 @@
 {
   "name": "@eclipse-glsp-examples/workflow-vscode-e2e",
-  "version": "2.9.0-next",
+  "version": "2.9.0",
   "private": true,
   "description": "VS Code integration tests for the GLSP workflow example",
   "keywords": [
@@ -40,9 +40,9 @@
     "watch": "tsc -w"
   },
   "devDependencies": {
-    "@eclipse-glsp-examples/workflow-e2e": "2.9.0-next.25",
-    "@eclipse-glsp-examples/workflow-server-bundled": "2.9.0-next.25",
-    "@eclipse-glsp/playwright": "2.9.0-next.25",
+    "@eclipse-glsp-examples/workflow-e2e": "2.9.0",
+    "@eclipse-glsp-examples/workflow-server-bundled": "2.9.0",
+    "@eclipse-glsp/playwright": "2.9.0",
     "@eclipse-glsp/playwright-vscode": "workspace:*",
     "@estruyf/github-actions-reporter": "^1.7.0",
     "@playwright/test": "^1.59.1",

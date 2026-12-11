@@ -1,6 +1,6 @@
 {
   "name": "workflow-glsp-webview",
-  "version": "2.9.0-next",
+  "version": "2.9.0",
   "private": true,
   "description": "Example of the Workflow GLSP diagram in a VS Code extensions (WebView part)",
   "keywords": [
@@ -37,8 +37,8 @@
     "watch:bundle": "node esbuild.js --watch"
   },
   "devDependencies": {
-    "@eclipse-glsp-examples/workflow-glsp": "2.9.0-next.25",
-    "@eclipse-glsp/client": "2.9.0-next.25",
+    "@eclipse-glsp-examples/workflow-glsp": "2.9.0",
+    "@eclipse-glsp/client": "2.9.0",
     "@eclipse-glsp/vscode-integration-webview": "workspace:*",
     "@vscode/codicons": "^0.0.44",
     "esbuild": "~0.28.0",
